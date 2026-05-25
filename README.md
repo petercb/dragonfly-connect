@@ -1,12 +1,10 @@
 # dragonfly-connect
 
-<!-- markdownlint-disable MD013 -->
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/petercb/dragonfly-connect/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/petercb/dragonfly-connect/tree/main)
 [![GitHub release (including prereleases)](https://img.shields.io/github/v/release/petercb/dragonfly-connect?include_prereleases&label=release)](https://github.com/petercb/dragonfly-connect/releases)
 [![GHCR](https://img.shields.io/badge/ghcr.io-petercb%2Fdragonfly--connect-2496ED?logo=github)](https://github.com/petercb/dragonfly-connect/pkgs/container/dragonfly-connect)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Go](https://img.shields.io/github/go-mod/go-version/petercb/dragonfly-connect)](go.mod)
-<!-- markdownlint-enable MD013 -->
 
 **dragonfly-connect** is a small **Minecraft Bedrock Edition** proxy: players
 connect to one address and immediately get an in-game **form menu** listing

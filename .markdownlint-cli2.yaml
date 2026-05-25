@@ -6,3 +6,6 @@ config:
     code_blocks: false
     tables: false
 fix: true
+ignores:
+  - .kiro/**
+  - tasks/*
