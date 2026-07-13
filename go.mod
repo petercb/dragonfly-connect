@@ -2,7 +2,7 @@ module github.com/petercb/dragonfly-connect
 
 go 1.26.1
 
-require github.com/df-mc/dragonfly v0.10.14
+require github.com/df-mc/dragonfly v0.11.0
 
 require (
 	github.com/brentp/intintmap v0.0.0-20251106190759-56907b1f8479 // indirect
