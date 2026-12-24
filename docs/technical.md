@@ -5,7 +5,7 @@
 - **SOLID**: Maintain single responsibility for config, forms, and server logic.
 - **KISS**: Keep the proxy logic simple; avoid unnecessary complexity.
 - **DRY**: Reuse form generation and config parsing logic.
-- **Agent Guidelines**: All AI agents must strictly follow [docs/agent_rules.md](file:///Users/pburns/git/dragonfly-connect/docs/agent_rules.md).
+- **Agent Guidelines**: All AI agents must strictly follow [AGENTS.md](../AGENTS.md).
 
 ## Technology Stack
 
